@@ -10,3 +10,37 @@
 6. When everyone finishes, the leader can return to the lobby for a rematch. Closing the leader's room disconnects everyone.
 
 The relay receives racer names, race settings, kart positions, pickups, hits and finish events. Anyone with a valid code can join before the race starts. Use this playtest with friends. Vehicle simulation and item effects run locally, so contacts and effects can differ between players. There is no host migration or reconnect during a race.
+
+# Party Racers audio trial credits
+
+The starting calls use Jeffrey M. Smith's recordings from Kenney Voiceover Pack 1
+(CC0), trimmed, retimed and mixed with original bells. The shared impact uses
+the OwlStorm paper recording below with a synthesized thump.
+
+Paper Harbor uses “Lanterns on the Tide” at 116, 123 and 136 BPM.
+Canopy Run uses “Firefly Switchbacks — Racing Edition” at 146, 156 and 172 BPM.
+Moonlit Marsh uses “Night Current” at 150, 162 and 182 BPM.
+Instrument samples from FluidR3 GM by Frank Wen, converted for
+[MIDI.js Soundfonts](https://github.com/gleitz/midi-js-soundfonts/tree/gh-pages)
+by Benjamin Gleitzman and contributors, [CC BY 3.0 US](https://creativecommons.org/licenses/by/3.0/us/).
+Samples were edited, resampled, sequenced and mixed with original percussion.
+The finish fanfare uses the same FluidR3 GM trumpet samples. The drift
+slide mixes synthesized friction with filtered [Crumpling Paper by OwlStorm](https://freesound.org/people/OwlStorm/sounds/151231/) (CC0).
+
+"Universal Spurts" voice recordings by Alba MacKenna,
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/),
+[source](https://opengameart.org/content/voice-pack%E2%94%82universal-spurts).
+Party Racers edits selected and trimmed takes, lightly changed pitch and EQ,
+normalized levels, and combined some takes into short reactions. The performer
+does not endorse Party Racers.
+
+Other recorded vocal sources are CC0.
+
+Pip Concept 4 uses CC0 recordings by [Brandon Song](https://opengameart.org/content/voice-clip-pack-male-adventurer-rpg),
+[boynet](https://freesound.org/people/boynet/sounds/879568/) and
+[Sadiquecat](https://freesound.org/people/Sadiquecat/sounds/812302/).
+The edits include trimming, pitch contours, layering and level adjustments.
+
+Boost releases and item effects use filtered [Long Bamboo Stick by Sadiquecat](https://freesound.org/people/Sadiquecat/sounds/855844/) (CC0) with synthesized airflow.
+Item effects also use [Mud Splat by Breviceps](https://freesound.org/people/Breviceps/sounds/445109/) and the paper recording above, both CC0.
+
